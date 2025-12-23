@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0b0b0b;
+}
+
+.hero {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(to right, #eaf7ff 55%, #000 100%);
+}
+
+.content {
+  width: 50%;
+  padding: 80px;
+}
+
+.marvel {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 64px;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+h1 span {
+  color: red;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #222;
+  margin-bottom: 30px;
+  max-width: 500px;
+}
+
+button {
+  padding: 14px 32px;
+  background: #f58220;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d96f12;
+}
+
+.image {
+  width: 50%;
+  background-image: url("https://mavzular.uz/wp-content/uploads/2024/10/kimni-sevishni-bilmadik-Glavni-uchun-rasmlar.jpg");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.9;
+}
